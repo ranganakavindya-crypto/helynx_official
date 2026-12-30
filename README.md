@@ -48,12 +48,12 @@ The `work-*.webp` files. The websites are photos of the real sites. `work-networ
 
 ## Logo files
 
-`assets/helynx-logo.svg` (full), `assets/helynx-mark.svg` (lynx only), `assets/helynx-wordmark.svg` and `helynx-wordmark-dark.svg` (name only).
+`helynx-logo.svg` (full), `helynx-mark.svg` (lynx only), `helynx-wordmark.svg` and `helynx-wordmark-dark.svg` (name only).
 
 ## If you move to your own domain
 
-Replace `https://ranganakavindya-crypto.github.io/helynx/` in the `.html` files, `sitemap.xml` and `robots.txt`.
+Replace `https://ranganakavindya-crypto.github.io/helynx_official/` in the `.html` files, `sitemap.xml` and `robots.txt`.
 
 ## Credits
 
-The film was supplied by Helynx and enlarged. The daytime sky in it comes from a photo of Colombo by Zoshua Colah on Unsplash (free licence). The city, its lynx and three of the game pictures were modelled for Helynx. The camera pictures in `work-cctv.webp` are free Unsplash photos by Zoshua Colah, Dmitriy Sarychev, Albert Stoynov, Simon Kadula and Compagnons. Font: Saira, SIL Open Font License, see `fonts/`.
+The film was supplied by Helynx and enlarged. The daytime sky in it comes from a photo of Colombo by Zoshua Colah on Unsplash (free licence). The city, its lynx and three of the game pictures were modelled for Helynx. The camera pictures in `work-cctv.webp` are free Unsplash photos by Zoshua Colah, Dmitriy Sarychev, Albert Stoynov, Simon Kadula and Compagnons. Font: Saira, SIL Open Font License, see `saira-LICENSE.txt`.

@@ -302,9 +302,9 @@ window.HELYNX = {
       ],
       "about": "Enter the cybernetic warzone: our latest high-performance sci-fi action title.",
       "more": "Enter the cybernetic warzone. Lead an armoured strike unit through neon streets where every machine has been turned against you.",
-      "image": "assets/games/overdrive.jpg",
+      "image": "overdrive.jpg",
       "mode": "side",
-      "wide": "assets/games/overdrive-wide.jpg"
+      "wide": "overdrive-wide.jpg"
     },
     {
       "name": "Neon Ascent",
@@ -314,7 +314,7 @@ window.HELYNX = {
       ],
       "about": "Cyber-themed action game",
       "more": "Fight upward through a vertical neon city, one district at a time, and take back the tower at the top.",
-      "image": "assets/games/neon-ascent.jpg",
+      "image": "neon-ascent.jpg",
       "mode": "climb"
     },
     {
@@ -325,7 +325,7 @@ window.HELYNX = {
       ],
       "about": "Sci-fi strategy game",
       "more": "Plan around the war table, build your crew of synthetics and choose which fights are worth having.",
-      "image": "assets/games/quantum-forge.jpg",
+      "image": "quantum-forge.jpg",
       "mode": "forge"
     },
     {
@@ -336,7 +336,7 @@ window.HELYNX = {
       ],
       "about": "Fast-paced shooter game",
       "more": "Quick rounds, heavy fire and no time to stand still. Track the helix units before they track you.",
-      "image": "assets/games/helix-hunter.jpg",
+      "image": "helix-hunter.jpg",
       "mode": "hunt"
     }
   ]

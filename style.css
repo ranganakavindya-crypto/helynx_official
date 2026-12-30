@@ -1,5 +1,5 @@
 /* Helynx City. White by day, black by night, road-sign green. */
-@font-face{font-family:Saira;src:url(fonts/saira.woff2) format('woff2');font-weight:100 900;font-stretch:50% 125%;font-display:swap}
+@font-face{font-family:Saira;src:url(saira.woff2) format('woff2');font-weight:100 900;font-stretch:50% 125%;font-display:swap}
 :root{--lime:#9be800;--bg:#fff;--ink:#0a0d0e;--soft:#4a5458;--line:#d3dadb;--pad:clamp(16px,3.4vw,52px);color-scheme:light}
 body.night{--bg:#10171a;--ink:#f3f6f6;--soft:#a9b3b6;--line:#2c3436;color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
