@@ -1,0 +1,11 @@
+{
+  "name": "helynx-website",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/main.js src/pages.js --bundle --minify --format=iife --target=es2020 --loader:.jpg=dataurl --loader:.webp=dataurl --outdir=js --entry-names=[name] --legal-comments=none"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.0",
+    "three": "^0.188.0"
+  }
+}
