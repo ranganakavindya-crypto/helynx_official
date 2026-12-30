@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /helynx/editor.html
+Sitemap: https://ranganakavindya-crypto.github.io/helynx/sitemap.xml

@@ -1,0 +1,59 @@
+/* The loading screen, the day and night switch, and the light look of every page. */
+#mode{all:unset;pointer-events:auto;box-sizing:border-box;flex:none;width:48px;height:48px;border-radius:12px;display:grid;place-items:center;cursor:pointer;background:var(--bg);color:var(--ink);transition:background .4s,color .4s;position:relative}
+#mode:focus-visible{outline:3px solid var(--ink);outline-offset:3px}#mode:hover{background:var(--lime);color:#000}
+#mode svg{width:23px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:rotate .7s cubic-bezier(.3,1.4,.5,1)}.day #mode svg{rotate:-20deg}
+#mode .mo,body.night #mode .so{display:none}body:not(.night) #mode .mo,body.night #mode .so{display:block}body:not(.night) #mode .so{display:none}
+#mode.busy::after{content:"";position:absolute;inset:4px;border-radius:50%;border:3px solid #0000;border-top-color:var(--lime);animation:sp .7s linear infinite}#mode.busy svg{opacity:.35}@keyframes sp{to{rotate:360deg}}
+.film #mode:not(:hover){background:#0a1210e6}.page #mode{background:none}
+@media(max-width:760px){#mode{width:44px;height:44px}.nav .talk+#mode{margin-left:0}.brand img+img{width:70px}}
+@media(max-width:400px){.nav{gap:6px!important}.nav .talk{padding-inline:.6em!important;font-size:.9rem!important}}
+
+/* loading: the lynx is drawn from tail to head */
+#loader{--k:0;background:radial-gradient(120% 90% at 50% 46%,#0d1713 0,#060b0c 55%,#04070a);align-content:center;padding:0 0 6vh;gap:26px;transition:clip-path .95s cubic-bezier(.7,0,.2,1),visibility 0s 1s;clip-path:circle(150% at 50% 46%)}
+#loader.gone{opacity:1;clip-path:circle(0% at 50% 46%)}
+.ld{position:relative;width:min(430px,70vw)}#loader .ld img{display:block;width:100%;height:auto}.ld img:first-child{opacity:.13;filter:grayscale(1)}
+.ld .up{position:absolute;inset:0;clip-path:inset(-10% calc(100% - var(--k)*100%) -10% 0);filter:drop-shadow(0 0 26px #9be80040)}
+.ld i{position:absolute!important;top:-9%;bottom:-9%;width:3px!important;height:auto!important;left:calc(var(--k)*100%);border-radius:3px;background:linear-gradient(#9be80000,#cfff6a 30% 70%,#9be80000)!important;box-shadow:0 0 22px 4px #9be80088;transform:none!important;transition:none!important;opacity:calc((1 - var(--k))*12)}
+#loader .wm{width:min(210px,42vw);height:auto}#loader b{all:unset;font:650 1.35rem/1 Saira,sans-serif;font-variant-numeric:tabular-nums;color:#dfe9e0;min-width:4ch;text-align:center}
+.flat #loader{display:none}
+
+/* ---------- day ---------- */
+html.day{background:#dfe8ec}
+html.day:has(body.film){background:#dfe8ec url(first-day.webp) 50% 50%/cover no-repeat fixed}html.day.live{background:#dfe8ec!important}
+.day .film{--bg:#fff;--ink:#0a0d0e;--soft:#46525a;--line:#d5dde0}
+.day .film::before{display:none}
+.day .film .hero{width:min(560px,40vw);background:#fffffff2;border-radius:18px;padding:clamp(22px,2.4vw,40px);box-shadow:0 24px 70px #0b243326}
+.day .film h1{text-shadow:none;font-size:clamp(2.1rem,3.05vw,3.6rem)}.day .film .hero p{text-shadow:none;color:#26313a}
+.day .film .btn.plain{background:#fff;box-shadow:inset 0 0 0 1.5px #55636b}.day .film .btn.plain:hover{background:var(--ink)}
+.day .film .card h2{background:#fffffff2;padding:.26em .5em .3em;border-radius:14px;width:fit-content;margin-bottom:8px;text-shadow:none;box-shadow:0 14px 40px #0b243322}
+.day .film .card>div{background:#fffffff5;box-shadow:0 24px 70px #0b24332e}
+.day .film .nav .links,.day .film #menu,.day .film .dock,.day .film #mode:not(:hover){background:#fffffff2;box-shadow:0 8px 28px #0b24331f}.day .film #mode:hover{background:var(--lime)}.day .film .brand{background:#0a1012}
+.day .film .more:hover{color:#4f7a00}
+.day .film #contact{--bg:#fff;--ink:#0a0d0e;--soft:#46525a;--line:#d5dde0;color:var(--ink);color-scheme:light;background:linear-gradient(90deg,#f4f8fafa,#f4f8fae0 34%,#f4f8fa00 58%)}
+.day .film #contact .form form,.day .film .faq{background:#fff;box-shadow:0 24px 70px #0b24331f}.day .film .faq{border-top-color:#0a1012}
+.day form input,.day textarea,.day form select{background:#fff;color:#0a0d0e;border-color:#7b888f}.day ::placeholder{color:#66737a}.day details p{color:#35424a}.day summary:hover{color:#4f7a00}
+.day form input:focus,.day textarea:focus,.day form select:focus{border-color:#4f7a00}
+.day footer{background:#070b0d;color:#f3f6f6}
+@media(max-width:760px){
+  html.day:has(body.film){background-size:auto min(57.5svh,108vw);background-position:62% 0;background-attachment:scroll}
+  .day .film .hero{width:auto;padding:18px}.day .film h1{font-size:clamp(1.75rem,7.7vw,2.7rem)}
+  .day .film .card h2{padding:.2em .5em .24em;margin-bottom:6px}
+  .day .film #contact{background:linear-gradient(#0000 38svh,#ecf1f4 52svh)}
+}
+.day .film.flat #contact{background:#ecf1f4}
+
+.day .page{--bg:#fff;--ink:#0a0d0e;--soft:#46525a;--line:#d5dde0}html.day:has(body.page){background:#e9eff2}
+.day #sparks{background:linear-gradient(#f3f7f9d1,#eef3f5f2 70%),url(street-day.webp) 50% 40%/cover no-repeat,#e9eff2}
+.day .page .nav{background:#fffffff5;border-bottom-color:#d5dde0}.day .page .brand{background:#0a1012;padding-left:12px}
+.day .page h1{background:linear-gradient(#0a0d0e 40%,#46525a);-webkit-background-clip:text;background-clip:text}
+.day .filters button{background:#fff;border-color:#8fb14a}.day .filters [aria-pressed=true]{background:var(--lime)}
+.day .pc,.day .gc{background:#fff;box-shadow:inset 0 0 0 1.5px #d5dde0,0 10px 34px #0b243314}.day .pc:hover,.day .pc:focus-within,.day .gc:hover{box-shadow:inset 0 0 0 2px #7fbf00,0 16px 44px #0b243322}.day .pc .name:focus-visible::after{outline-color:#0a0d0e}
+.day .go,.day .team i{color:#4a7300}.day .gc .tags span{background:#05080cd9;color:#fff}
+.day .three p,.day .serv p,.day .how p,.day .team p,.day .end p{color:#35424a}
+.day .serv ul{background:#d5dde0;border-color:#d5dde0}.day .serv li{background:#f0f4f6}.day .serv svg{stroke:#4f7f00}
+.day .team li,.day .prom li{border-color:#cdd6da}.day .for li{border-color:#8fb14a}
+.day .page .star{--ink:#f3f6f6;--bg:#10171e;color:#f3f6f6;background:#05080c}.day .page .star h1{background:linear-gradient(#fff 30%,#97a1ae);-webkit-background-clip:text;background-clip:text}.day .page .star h1 span:first-child{background:linear-gradient(#d4ff7a,#7ed300);-webkit-background-clip:text;background-clip:text}
+.day .mark{background:#0a1012;border-radius:24px;padding:7% 8%}
+@media(max-width:760px){.day .page .links{background:#fff!important;box-shadow:0 14px 40px #0b243333,0 0 0 1px #d5dde0}.day .mark{padding:7% 20%}}
+@media(prefers-reduced-motion:reduce){#loader{transition:none!important}}
+@media(hover:none){.film #mode:hover{background:#0a1210e6;color:var(--ink)}.day .film #mode:hover{background:#fffffff2;color:var(--ink)}}
